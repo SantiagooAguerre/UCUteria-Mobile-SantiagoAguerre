@@ -1,0 +1,12 @@
+{
+  "products": [
+    { "id": "c1", "name": "Espresso", "price": 120, "category": "Café", "img": "../img/Espresso.jpg", "desc": "Corto e intenso." },
+    { "id": "c2", "name": "Latte", "price": 180, "category": "Café", "img": "../img/Latte.jpg", "desc": "Con leche espumada." },
+    { "id": "t1", "name": "Té Verde", "price": 140, "category": "Té", "img": "../img/te.jpeg", "desc": "Suave y herbal." },
+    { "id": "t2", "name": "Té Chai", "price": 160, "category": "Té", "img": "../img/techai.jpg", "desc": "Especias aromáticas." },
+    { "id": "p1", "name": "Medialuna", "price": 90, "category": "Pastelería", "img": "../img/medialuna.jpg", "desc": "Mantecosas y doradas." },
+    { "id": "p2", "name": "Torta Chocolate", "price": 220, "category": "Pastelería", "img": "../img/TortaChoc.jpg", "desc": "Fudge intenso." },
+    { "id": "s1", "name": "Sándwich Jamón", "price": 260, "category": "Sándwiches", "img": "../img/sandwichjam.jpg", "desc": "Clásico de la casa." },
+    { "id": "s2", "name": "Veggie Grill", "price": 280, "category": "Sándwiches", "img": "../img/veggie.jpeg", "desc": "Verduras asadas." }
+  ]
+}
