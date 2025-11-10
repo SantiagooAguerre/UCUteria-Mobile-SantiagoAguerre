@@ -1,8 +1,8 @@
 import React from "react";
-import { View, Text, StyleSheet, ImageBackground, Dimensions, ScrollView } from "react-native";
-import NavBar from "./components/NavBar";
+import { Dimensions, ImageBackground, ScrollView, StyleSheet, Text, View } from "react-native";
 import Footer from "./components/Footer";
 import Menu from "./components/Menu";
+import NavBar from "./components/NavBar";
 
 const { height: screenHeight } = Dimensions.get("window");
 
@@ -19,9 +19,11 @@ export default function Index() {
                     </View>
                 </View>
             </ImageBackground>
+
             <View style={styles.menuSection}>
                 <Menu />
             </View>
+
             <Footer />
         </ScrollView>
     );
@@ -33,7 +35,7 @@ const styles = StyleSheet.create({
         backgroundColor: "#8f7b6b",
     },
     background: {
-        height: screenHeight,
+        height: screenHeight * 1,
         width: "100%",
     },
     overlay: {

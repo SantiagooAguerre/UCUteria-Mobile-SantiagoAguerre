@@ -1,8 +1,8 @@
-import React, { useEffect, useState } from "react";
-import { View, Text, FlatList, TouchableOpacity, TextInput, Alert, StyleSheet, Modal, ScrollView, KeyboardAvoidingView, Platform } from "react-native";
+import { FontAwesome } from "@expo/vector-icons";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { useRouter } from "expo-router";
-import { FontAwesome } from "@expo/vector-icons";
+import React, { useEffect, useState } from "react";
+import { Alert, FlatList, Modal, ScrollView, StyleSheet, Text, TextInput, TouchableOpacity, View } from "react-native";
 
 export default function Cart() {
     const [cart, setCart] = useState<any[]>([]);
@@ -49,11 +49,11 @@ export default function Cart() {
         if (code === "DESC10") {
             setDescuento(10);
             AsyncStorage.setItem("cart_cupon", code);
-            Alert.alert("✅ Cupón aplicado: 10% de descuento");
+            Alert.alert("Cupón aplicado: 10% de descuento");
             return;
         }
         setDescuento(0);
-        Alert.alert("❌ Cupón inválido");
+        Alert.alert("Cupón inválido");
     };
 
     const increaseQty = (id: string | number) => {
@@ -118,7 +118,7 @@ export default function Cart() {
                 <Text style={styles.backText}>← Volver</Text>
             </TouchableOpacity>
             <Text style={styles.title}>
-                <FontAwesome name="shopping-cart" size={30} color="#fff" style={styles.icon} />Tu Carrito
+                <FontAwesome name="shopping-cart" size={30} color="#fff" style={styles.icon} /> Tu Carrito
             </Text>
             <FlatList data={cart} keyExtractor={(item) => String(item.id)} renderItem={({ item }) => (
                 <View style={styles.item}>
